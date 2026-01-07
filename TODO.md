@@ -1,0 +1,1 @@
+- [x] Edit src/item/item.service.ts to provide defaults in destructuring of queryDto in findAll method
